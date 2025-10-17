@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* src/index.css or App.css */
+input,
+textarea,
+button {
+    letter-spacing: 0.5px;
+}
+
+button {
+    text-transform: uppercase;
+    font-weight: 700;
+}
